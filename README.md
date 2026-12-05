@@ -2,7 +2,7 @@
 
 IS 445 Data Visualization (UIUC) final project, Fall 2026.
 
-**Team:** Trupti Reddy, Omkar, Darshan
+**Team:** Trupti Reddy (tdreddy2), Omkar Chougule (okc2), Darshan Dhene (ddhene2)
 
 ## What's here
 
