@@ -1,0 +1,14 @@
+title: "Flight Delays at O'Hare: Causes, Airlines and Weather"
+description: "IS 445 Final Project, Part 3: an article about late flights at Chicago O'Hare."
+authors: "Trupti Reddy, Omkar Chougule and Darshan Dhene"
+
+# GitHub Pages project site: https://truptireddy23.github.io/ord-flight-delays/
+baseurl: "/ord-flight-delays"
+url: "https://truptireddy23.github.io"
+
+markdown: kramdown
+exclude:
+  - make_charts.py
+  - README.md
+  - data/Airline_Delay_Cause.csv
+  - python_notebooks
