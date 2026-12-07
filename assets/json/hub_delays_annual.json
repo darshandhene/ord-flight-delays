@@ -1,0 +1,354 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "data": {
+    "values": [
+      {
+        "airport": "ATL",
+        "year": 2018,
+        "arr_flights": 391098.0,
+        "arr_del15": 60608.0,
+        "late_rate": 0.15496883
+      },
+      {
+        "airport": "ATL",
+        "year": 2019,
+        "arr_flights": 395670.0,
+        "arr_del15": 55828.0,
+        "late_rate": 0.14109738
+      },
+      {
+        "airport": "ATL",
+        "year": 2020,
+        "arr_flights": 255307.0,
+        "arr_del15": 19715.0,
+        "late_rate": 0.07722076
+      },
+      {
+        "airport": "ATL",
+        "year": 2021,
+        "arr_flights": 313281.0,
+        "arr_del15": 35147.0,
+        "late_rate": 0.11219001
+      },
+      {
+        "airport": "ATL",
+        "year": 2022,
+        "arr_flights": 317910.0,
+        "arr_del15": 50355.0,
+        "late_rate": 0.15839389
+      },
+      {
+        "airport": "ATL",
+        "year": 2023,
+        "arr_flights": 336902.0,
+        "arr_del15": 55727.0,
+        "late_rate": 0.16541012
+      },
+      {
+        "airport": "ATL",
+        "year": 2024,
+        "arr_flights": 342538.0,
+        "arr_del15": 58817.0,
+        "late_rate": 0.17170942
+      },
+      {
+        "airport": "ATL",
+        "year": 2025,
+        "arr_flights": 349033.0,
+        "arr_del15": 64708.0,
+        "late_rate": 0.18539221
+      },
+      {
+        "airport": "DEN",
+        "year": 2018,
+        "arr_flights": 265528.0,
+        "arr_del15": 45025.0,
+        "late_rate": 0.1695678
+      },
+      {
+        "airport": "DEN",
+        "year": 2019,
+        "arr_flights": 286946.0,
+        "arr_del15": 56811.0,
+        "late_rate": 0.19798499
+      },
+      {
+        "airport": "DEN",
+        "year": 2020,
+        "arr_flights": 205528.0,
+        "arr_del15": 18999.0,
+        "late_rate": 0.09243996
+      },
+      {
+        "airport": "DEN",
+        "year": 2021,
+        "arr_flights": 268103.0,
+        "arr_del15": 49969.0,
+        "late_rate": 0.18637986
+      },
+      {
+        "airport": "DEN",
+        "year": 2022,
+        "arr_flights": 278952.0,
+        "arr_del15": 55721.0,
+        "late_rate": 0.19975121
+      },
+      {
+        "airport": "DEN",
+        "year": 2023,
+        "arr_flights": 299430.0,
+        "arr_del15": 62805.0,
+        "late_rate": 0.20974852
+      },
+      {
+        "airport": "DEN",
+        "year": 2024,
+        "arr_flights": 313280.0,
+        "arr_del15": 57607.0,
+        "late_rate": 0.18388343
+      },
+      {
+        "airport": "DEN",
+        "year": 2025,
+        "arr_flights": 317675.0,
+        "arr_del15": 73936.0,
+        "late_rate": 0.23274101
+      },
+      {
+        "airport": "DFW",
+        "year": 2018,
+        "arr_flights": 280347.0,
+        "arr_del15": 52886.0,
+        "late_rate": 0.18864479
+      },
+      {
+        "airport": "DFW",
+        "year": 2019,
+        "arr_flights": 304811.0,
+        "arr_del15": 60396.0,
+        "late_rate": 0.19814246
+      },
+      {
+        "airport": "DFW",
+        "year": 2020,
+        "arr_flights": 225796.0,
+        "arr_del15": 30635.0,
+        "late_rate": 0.13567557
+      },
+      {
+        "airport": "DFW",
+        "year": 2021,
+        "arr_flights": 280342.0,
+        "arr_del15": 52081.0,
+        "late_rate": 0.18577666
+      },
+      {
+        "airport": "DFW",
+        "year": 2022,
+        "arr_flights": 276702.0,
+        "arr_del15": 53937.0,
+        "late_rate": 0.19492812
+      },
+      {
+        "airport": "DFW",
+        "year": 2023,
+        "arr_flights": 290351.0,
+        "arr_del15": 60305.0,
+        "late_rate": 0.20769689
+      },
+      {
+        "airport": "DFW",
+        "year": 2024,
+        "arr_flights": 315680.0,
+        "arr_del15": 74664.0,
+        "late_rate": 0.23651799
+      },
+      {
+        "airport": "DFW",
+        "year": 2025,
+        "arr_flights": 316544.0,
+        "arr_del15": 75735.0,
+        "late_rate": 0.23925584
+      },
+      {
+        "airport": "ORD",
+        "year": 2018,
+        "arr_flights": 389349.0,
+        "arr_del15": 79392.0,
+        "late_rate": 0.2039096
+      },
+      {
+        "airport": "ORD",
+        "year": 2019,
+        "arr_flights": 401538.0,
+        "arr_del15": 87655.0,
+        "late_rate": 0.21829814
+      },
+      {
+        "airport": "ORD",
+        "year": 2020,
+        "arr_flights": 226312.0,
+        "arr_del15": 21011.0,
+        "late_rate": 0.09284086
+      },
+      {
+        "airport": "ORD",
+        "year": 2021,
+        "arr_flights": 285566.0,
+        "arr_del15": 46281.0,
+        "late_rate": 0.16206761
+      },
+      {
+        "airport": "ORD",
+        "year": 2022,
+        "arr_flights": 296192.0,
+        "arr_del15": 51701.0,
+        "late_rate": 0.17455232
+      },
+      {
+        "airport": "ORD",
+        "year": 2023,
+        "arr_flights": 295107.0,
+        "arr_del15": 56837.0,
+        "late_rate": 0.19259794
+      },
+      {
+        "airport": "ORD",
+        "year": 2024,
+        "arr_flights": 318122.0,
+        "arr_del15": 65018.0,
+        "late_rate": 0.20438071
+      },
+      {
+        "airport": "ORD",
+        "year": 2025,
+        "arr_flights": 357291.0,
+        "arr_del15": 89083.0,
+        "late_rate": 0.24932898
+      }
+    ]
+  },
+  "width": "container",
+  "height": 300,
+  "config": {
+    "view": {
+      "stroke": null
+    },
+    "axis": {
+      "labelFontSize": 12,
+      "titleFontSize": 13
+    }
+  },
+  "description": "Annual BTS delay rates at Chicago O\u2019Hare, Atlanta, Dallas/Fort Worth, and Denver.",
+  "mark": {
+    "type": "line",
+    "point": {
+      "filled": true,
+      "size": 54
+    }
+  },
+  "encoding": {
+    "x": {
+      "field": "year",
+      "type": "ordinal",
+      "title": "Year",
+      "axis": {
+        "labelAngle": 0
+      }
+    },
+    "y": {
+      "field": "late_rate",
+      "type": "quantitative",
+      "title": "Flights 15+ min late (%)",
+      "axis": {
+        "format": ".0%"
+      }
+    },
+    "color": {
+      "field": "airport",
+      "type": "nominal",
+      "title": "Airport",
+      "scale": {
+        "domain": [
+          "ORD",
+          "ATL",
+          "DFW",
+          "DEN"
+        ],
+        "range": [
+          "#0e3d7e",
+          "#626262",
+          "#8c3e29",
+          "#35775c"
+        ]
+      },
+      "legend": {
+        "orient": "top"
+      }
+    },
+    "strokeDash": {
+      "field": "airport",
+      "type": "nominal",
+      "title": "Airport",
+      "scale": {
+        "domain": [
+          "ORD",
+          "ATL",
+          "DFW",
+          "DEN"
+        ],
+        "range": [
+          [
+            1,
+            0
+          ],
+          [
+            6,
+            3
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            8,
+            3,
+            2,
+            3
+          ]
+        ]
+      },
+      "legend": {
+        "orient": "top"
+      }
+    },
+    "tooltip": [
+      {
+        "field": "airport",
+        "title": "Airport"
+      },
+      {
+        "field": "year",
+        "title": "Year"
+      },
+      {
+        "field": "late_rate",
+        "type": "quantitative",
+        "title": "Flights 15+ min late",
+        "format": ".1%"
+      },
+      {
+        "field": "arr_del15",
+        "type": "quantitative",
+        "title": "Late arrivals",
+        "format": ",.0f"
+      },
+      {
+        "field": "arr_flights",
+        "type": "quantitative",
+        "title": "Reported flights",
+        "format": ",.0f"
+      }
+    ]
+  }
+}
