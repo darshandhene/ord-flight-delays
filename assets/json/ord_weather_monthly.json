@@ -1,0 +1,926 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "data": {
+    "values": [
+      {
+        "arr_flights": 29905.0,
+        "arr_del15": 6295.0,
+        "arr_cancelled": 754.0,
+        "snow_days": 6,
+        "month": "Jan 2018",
+        "late_rate": 0.21049992
+      },
+      {
+        "arr_flights": 27245.0,
+        "arr_del15": 5645.0,
+        "arr_cancelled": 1427.0,
+        "snow_days": 10,
+        "month": "Feb 2018",
+        "late_rate": 0.20719398
+      },
+      {
+        "arr_flights": 31489.0,
+        "arr_del15": 4261.0,
+        "arr_cancelled": 647.0,
+        "snow_days": 2,
+        "month": "Mar 2018",
+        "late_rate": 0.13531709
+      },
+      {
+        "arr_flights": 31153.0,
+        "arr_del15": 4734.0,
+        "arr_cancelled": 301.0,
+        "snow_days": 6,
+        "month": "Apr 2018",
+        "late_rate": 0.15195968
+      },
+      {
+        "arr_flights": 33124.0,
+        "arr_del15": 7630.0,
+        "arr_cancelled": 985.0,
+        "snow_days": 0,
+        "month": "May 2018",
+        "late_rate": 0.23034658
+      },
+      {
+        "arr_flights": 34301.0,
+        "arr_del15": 9938.0,
+        "arr_cancelled": 1474.0,
+        "snow_days": 0,
+        "month": "Jun 2018",
+        "late_rate": 0.28972916
+      },
+      {
+        "arr_flights": 35135.0,
+        "arr_del15": 7525.0,
+        "arr_cancelled": 568.0,
+        "snow_days": 0,
+        "month": "Jul 2018",
+        "late_rate": 0.2141739
+      },
+      {
+        "arr_flights": 35255.0,
+        "arr_del15": 9345.0,
+        "arr_cancelled": 946.0,
+        "snow_days": 0,
+        "month": "Aug 2018",
+        "late_rate": 0.26506878
+      },
+      {
+        "arr_flights": 32839.0,
+        "arr_del15": 5600.0,
+        "arr_cancelled": 598.0,
+        "snow_days": 0,
+        "month": "Sep 2018",
+        "late_rate": 0.17052894
+      },
+      {
+        "arr_flights": 34324.0,
+        "arr_del15": 5937.0,
+        "arr_cancelled": 209.0,
+        "snow_days": 0,
+        "month": "Oct 2018",
+        "late_rate": 0.17296935
+      },
+      {
+        "arr_flights": 32099.0,
+        "arr_del15": 6226.0,
+        "arr_cancelled": 1240.0,
+        "snow_days": 6,
+        "month": "Nov 2018",
+        "late_rate": 0.19396243
+      },
+      {
+        "arr_flights": 32480.0,
+        "arr_del15": 6256.0,
+        "arr_cancelled": 329.0,
+        "snow_days": 3,
+        "month": "Dec 2018",
+        "late_rate": 0.19261084
+      },
+      {
+        "arr_flights": 31067.0,
+        "arr_del15": 7661.0,
+        "arr_cancelled": 3610.0,
+        "snow_days": 15,
+        "month": "Jan 2019",
+        "late_rate": 0.24659607
+      },
+      {
+        "arr_flights": 28392.0,
+        "arr_del15": 7837.0,
+        "arr_cancelled": 1626.0,
+        "snow_days": 9,
+        "month": "Feb 2019",
+        "late_rate": 0.27602846
+      },
+      {
+        "arr_flights": 32769.0,
+        "arr_del15": 5188.0,
+        "arr_cancelled": 580.0,
+        "snow_days": 2,
+        "month": "Mar 2019",
+        "late_rate": 0.15832036
+      },
+      {
+        "arr_flights": 32533.0,
+        "arr_del15": 5776.0,
+        "arr_cancelled": 1249.0,
+        "snow_days": 2,
+        "month": "Apr 2019",
+        "late_rate": 0.1775428
+      },
+      {
+        "arr_flights": 34413.0,
+        "arr_del15": 7695.0,
+        "arr_cancelled": 663.0,
+        "snow_days": 0,
+        "month": "May 2019",
+        "late_rate": 0.22360736
+      },
+      {
+        "arr_flights": 34804.0,
+        "arr_del15": 11262.0,
+        "arr_cancelled": 888.0,
+        "snow_days": 0,
+        "month": "Jun 2019",
+        "late_rate": 0.3235835
+      },
+      {
+        "arr_flights": 35771.0,
+        "arr_del15": 8919.0,
+        "arr_cancelled": 1377.0,
+        "snow_days": 0,
+        "month": "Jul 2019",
+        "late_rate": 0.24933605
+      },
+      {
+        "arr_flights": 35837.0,
+        "arr_del15": 8153.0,
+        "arr_cancelled": 994.0,
+        "snow_days": 0,
+        "month": "Aug 2019",
+        "late_rate": 0.2275023
+      },
+      {
+        "arr_flights": 34264.0,
+        "arr_del15": 7336.0,
+        "arr_cancelled": 1118.0,
+        "snow_days": 0,
+        "month": "Sep 2019",
+        "late_rate": 0.21410226
+      },
+      {
+        "arr_flights": 35523.0,
+        "arr_del15": 5938.0,
+        "arr_cancelled": 238.0,
+        "snow_days": 2,
+        "month": "Oct 2019",
+        "late_rate": 0.16715931
+      },
+      {
+        "arr_flights": 32966.0,
+        "arr_del15": 5208.0,
+        "arr_cancelled": 830.0,
+        "snow_days": 3,
+        "month": "Nov 2019",
+        "late_rate": 0.15798095
+      },
+      {
+        "arr_flights": 33199.0,
+        "arr_del15": 6682.0,
+        "arr_cancelled": 365.0,
+        "snow_days": 5,
+        "month": "Dec 2019",
+        "late_rate": 0.20127112
+      },
+      {
+        "arr_flights": 31386.0,
+        "arr_del15": 4802.0,
+        "arr_cancelled": 1184.0,
+        "snow_days": 7,
+        "month": "Jan 2020",
+        "late_rate": 0.15299815
+      },
+      {
+        "arr_flights": 29842.0,
+        "arr_del15": 5058.0,
+        "arr_cancelled": 577.0,
+        "snow_days": 8,
+        "month": "Feb 2020",
+        "late_rate": 0.16949266
+      },
+      {
+        "arr_flights": 33738.0,
+        "arr_del15": 2603.0,
+        "arr_cancelled": 5704.0,
+        "snow_days": 2,
+        "month": "Mar 2020",
+        "late_rate": 0.07715336
+      },
+      {
+        "arr_flights": 15492.0,
+        "arr_del15": 431.0,
+        "arr_cancelled": 5810.0,
+        "snow_days": 2,
+        "month": "Apr 2020",
+        "late_rate": 0.02782081
+      },
+      {
+        "arr_flights": 8601.0,
+        "arr_del15": 461.0,
+        "arr_cancelled": 299.0,
+        "snow_days": 0,
+        "month": "May 2020",
+        "late_rate": 0.05359842
+      },
+      {
+        "arr_flights": 8845.0,
+        "arr_del15": 586.0,
+        "arr_cancelled": 15.0,
+        "snow_days": 0,
+        "month": "Jun 2020",
+        "late_rate": 0.06625212
+      },
+      {
+        "arr_flights": 16300.0,
+        "arr_del15": 1289.0,
+        "arr_cancelled": 72.0,
+        "snow_days": 0,
+        "month": "Jul 2020",
+        "late_rate": 0.07907975
+      },
+      {
+        "arr_flights": 18285.0,
+        "arr_del15": 1128.0,
+        "arr_cancelled": 185.0,
+        "snow_days": 0,
+        "month": "Aug 2020",
+        "late_rate": 0.06168991
+      },
+      {
+        "arr_flights": 16709.0,
+        "arr_del15": 875.0,
+        "arr_cancelled": 76.0,
+        "snow_days": 0,
+        "month": "Sep 2020",
+        "late_rate": 0.05236699
+      },
+      {
+        "arr_flights": 16396.0,
+        "arr_del15": 1388.0,
+        "arr_cancelled": 25.0,
+        "snow_days": 0,
+        "month": "Oct 2020",
+        "late_rate": 0.08465479
+      },
+      {
+        "arr_flights": 15472.0,
+        "arr_del15": 974.0,
+        "arr_cancelled": 40.0,
+        "snow_days": 1,
+        "month": "Nov 2020",
+        "late_rate": 0.06295243
+      },
+      {
+        "arr_flights": 15246.0,
+        "arr_del15": 1416.0,
+        "arr_cancelled": 214.0,
+        "snow_days": 2,
+        "month": "Dec 2020",
+        "late_rate": 0.09287682
+      },
+      {
+        "arr_flights": 14084.0,
+        "arr_del15": 1758.0,
+        "arr_cancelled": 424.0,
+        "snow_days": 11,
+        "month": "Jan 2021",
+        "late_rate": 0.12482249
+      },
+      {
+        "arr_flights": 13321.0,
+        "arr_del15": 2314.0,
+        "arr_cancelled": 671.0,
+        "snow_days": 14,
+        "month": "Feb 2021",
+        "late_rate": 0.17371068
+      },
+      {
+        "arr_flights": 17786.0,
+        "arr_del15": 1846.0,
+        "arr_cancelled": 218.0,
+        "snow_days": 1,
+        "month": "Mar 2021",
+        "late_rate": 0.1037895
+      },
+      {
+        "arr_flights": 18858.0,
+        "arr_del15": 1534.0,
+        "arr_cancelled": 50.0,
+        "snow_days": 0,
+        "month": "Apr 2021",
+        "late_rate": 0.08134479
+      },
+      {
+        "arr_flights": 22701.0,
+        "arr_del15": 2012.0,
+        "arr_cancelled": 25.0,
+        "snow_days": 0,
+        "month": "May 2021",
+        "late_rate": 0.08863046
+      },
+      {
+        "arr_flights": 27210.0,
+        "arr_del15": 6348.0,
+        "arr_cancelled": 486.0,
+        "snow_days": 0,
+        "month": "Jun 2021",
+        "late_rate": 0.23329658
+      },
+      {
+        "arr_flights": 30734.0,
+        "arr_del15": 6449.0,
+        "arr_cancelled": 409.0,
+        "snow_days": 0,
+        "month": "Jul 2021",
+        "late_rate": 0.20983276
+      },
+      {
+        "arr_flights": 30913.0,
+        "arr_del15": 7124.0,
+        "arr_cancelled": 1738.0,
+        "snow_days": 0,
+        "month": "Aug 2021",
+        "late_rate": 0.23045321
+      },
+      {
+        "arr_flights": 28747.0,
+        "arr_del15": 3668.0,
+        "arr_cancelled": 438.0,
+        "snow_days": 0,
+        "month": "Sep 2021",
+        "late_rate": 0.12759592
+      },
+      {
+        "arr_flights": 29759.0,
+        "arr_del15": 5543.0,
+        "arr_cancelled": 946.0,
+        "snow_days": 0,
+        "month": "Oct 2021",
+        "late_rate": 0.18626298
+      },
+      {
+        "arr_flights": 25770.0,
+        "arr_del15": 3256.0,
+        "arr_cancelled": 230.0,
+        "snow_days": 0,
+        "month": "Nov 2021",
+        "late_rate": 0.12634847
+      },
+      {
+        "arr_flights": 25683.0,
+        "arr_del15": 4429.0,
+        "arr_cancelled": 596.0,
+        "snow_days": 2,
+        "month": "Dec 2021",
+        "late_rate": 0.1724487
+      },
+      {
+        "arr_flights": 23955.0,
+        "arr_del15": 4472.0,
+        "arr_cancelled": 1946.0,
+        "snow_days": 10,
+        "month": "Jan 2022",
+        "late_rate": 0.18668336
+      },
+      {
+        "arr_flights": 22124.0,
+        "arr_del15": 4626.0,
+        "arr_cancelled": 1538.0,
+        "snow_days": 9,
+        "month": "Feb 2022",
+        "late_rate": 0.2090942
+      },
+      {
+        "arr_flights": 24962.0,
+        "arr_del15": 4310.0,
+        "arr_cancelled": 219.0,
+        "snow_days": 3,
+        "month": "Mar 2022",
+        "late_rate": 0.17266245
+      },
+      {
+        "arr_flights": 24498.0,
+        "arr_del15": 4101.0,
+        "arr_cancelled": 463.0,
+        "snow_days": 3,
+        "month": "Apr 2022",
+        "late_rate": 0.16740142
+      },
+      {
+        "arr_flights": 25257.0,
+        "arr_del15": 3943.0,
+        "arr_cancelled": 354.0,
+        "snow_days": 0,
+        "month": "May 2022",
+        "late_rate": 0.15611514
+      },
+      {
+        "arr_flights": 25370.0,
+        "arr_del15": 4439.0,
+        "arr_cancelled": 633.0,
+        "snow_days": 0,
+        "month": "Jun 2022",
+        "late_rate": 0.17497044
+      },
+      {
+        "arr_flights": 26025.0,
+        "arr_del15": 5284.0,
+        "arr_cancelled": 611.0,
+        "snow_days": 0,
+        "month": "Jul 2022",
+        "late_rate": 0.20303554
+      },
+      {
+        "arr_flights": 26122.0,
+        "arr_del15": 5309.0,
+        "arr_cancelled": 1072.0,
+        "snow_days": 0,
+        "month": "Aug 2022",
+        "late_rate": 0.20323865
+      },
+      {
+        "arr_flights": 25109.0,
+        "arr_del15": 3201.0,
+        "arr_cancelled": 202.0,
+        "snow_days": 0,
+        "month": "Sep 2022",
+        "late_rate": 0.12748417
+      },
+      {
+        "arr_flights": 24994.0,
+        "arr_del15": 2780.0,
+        "arr_cancelled": 108.0,
+        "snow_days": 0,
+        "month": "Oct 2022",
+        "late_rate": 0.11122669
+      },
+      {
+        "arr_flights": 23660.0,
+        "arr_del15": 3886.0,
+        "arr_cancelled": 446.0,
+        "snow_days": 2,
+        "month": "Nov 2022",
+        "late_rate": 0.16424345
+      },
+      {
+        "arr_flights": 24116.0,
+        "arr_del15": 5350.0,
+        "arr_cancelled": 970.0,
+        "snow_days": 4,
+        "month": "Dec 2022",
+        "late_rate": 0.22184442
+      },
+      {
+        "arr_flights": 23156.0,
+        "arr_del15": 5348.0,
+        "arr_cancelled": 382.0,
+        "snow_days": 9,
+        "month": "Jan 2023",
+        "late_rate": 0.23095526
+      },
+      {
+        "arr_flights": 22125.0,
+        "arr_del15": 4024.0,
+        "arr_cancelled": 453.0,
+        "snow_days": 2,
+        "month": "Feb 2023",
+        "late_rate": 0.18187571
+      },
+      {
+        "arr_flights": 24933.0,
+        "arr_del15": 5093.0,
+        "arr_cancelled": 327.0,
+        "snow_days": 5,
+        "month": "Mar 2023",
+        "late_rate": 0.20426744
+      },
+      {
+        "arr_flights": 24243.0,
+        "arr_del15": 4841.0,
+        "arr_cancelled": 596.0,
+        "snow_days": 2,
+        "month": "Apr 2023",
+        "late_rate": 0.19968651
+      },
+      {
+        "arr_flights": 25060.0,
+        "arr_del15": 3917.0,
+        "arr_cancelled": 86.0,
+        "snow_days": 0,
+        "month": "May 2023",
+        "late_rate": 0.15630487
+      },
+      {
+        "arr_flights": 24979.0,
+        "arr_del15": 5981.0,
+        "arr_cancelled": 531.0,
+        "snow_days": 0,
+        "month": "Jun 2023",
+        "late_rate": 0.23944113
+      },
+      {
+        "arr_flights": 26045.0,
+        "arr_del15": 7455.0,
+        "arr_cancelled": 879.0,
+        "snow_days": 0,
+        "month": "Jul 2023",
+        "late_rate": 0.28623536
+      },
+      {
+        "arr_flights": 26663.0,
+        "arr_del15": 5605.0,
+        "arr_cancelled": 359.0,
+        "snow_days": 0,
+        "month": "Aug 2023",
+        "late_rate": 0.2102164
+      },
+      {
+        "arr_flights": 25335.0,
+        "arr_del15": 4674.0,
+        "arr_cancelled": 165.0,
+        "snow_days": 0,
+        "month": "Sep 2023",
+        "late_rate": 0.18448786
+      },
+      {
+        "arr_flights": 25908.0,
+        "arr_del15": 3611.0,
+        "arr_cancelled": 69.0,
+        "snow_days": 1,
+        "month": "Oct 2023",
+        "late_rate": 0.1393778
+      },
+      {
+        "arr_flights": 23078.0,
+        "arr_del15": 3107.0,
+        "arr_cancelled": 32.0,
+        "snow_days": 1,
+        "month": "Nov 2023",
+        "late_rate": 0.13463038
+      },
+      {
+        "arr_flights": 23582.0,
+        "arr_del15": 3181.0,
+        "arr_cancelled": 53.0,
+        "snow_days": 2,
+        "month": "Dec 2023",
+        "late_rate": 0.13489102
+      },
+      {
+        "arr_flights": 23002.0,
+        "arr_del15": 5967.0,
+        "arr_cancelled": 1717.0,
+        "snow_days": 11,
+        "month": "Jan 2024",
+        "late_rate": 0.25941223
+      },
+      {
+        "arr_flights": 21871.0,
+        "arr_del15": 2555.0,
+        "arr_cancelled": 85.0,
+        "snow_days": 1,
+        "month": "Feb 2024",
+        "late_rate": 0.11682136
+      },
+      {
+        "arr_flights": 25068.0,
+        "arr_del15": 4131.0,
+        "arr_cancelled": 116.0,
+        "snow_days": 1,
+        "month": "Mar 2024",
+        "late_rate": 0.16479177
+      },
+      {
+        "arr_flights": 26443.0,
+        "arr_del15": 4485.0,
+        "arr_cancelled": 118.0,
+        "snow_days": 0,
+        "month": "Apr 2024",
+        "late_rate": 0.1696101
+      },
+      {
+        "arr_flights": 27924.0,
+        "arr_del15": 7710.0,
+        "arr_cancelled": 497.0,
+        "snow_days": 0,
+        "month": "May 2024",
+        "late_rate": 0.27610657
+      },
+      {
+        "arr_flights": 27590.0,
+        "arr_del15": 6795.0,
+        "arr_cancelled": 392.0,
+        "snow_days": 0,
+        "month": "Jun 2024",
+        "late_rate": 0.24628489
+      },
+      {
+        "arr_flights": 28139.0,
+        "arr_del15": 7734.0,
+        "arr_cancelled": 735.0,
+        "snow_days": 0,
+        "month": "Jul 2024",
+        "late_rate": 0.27484985
+      },
+      {
+        "arr_flights": 29139.0,
+        "arr_del15": 7650.0,
+        "arr_cancelled": 396.0,
+        "snow_days": 0,
+        "month": "Aug 2024",
+        "late_rate": 0.26253475
+      },
+      {
+        "arr_flights": 28209.0,
+        "arr_del15": 4322.0,
+        "arr_cancelled": 83.0,
+        "snow_days": 0,
+        "month": "Sep 2024",
+        "late_rate": 0.15321351
+      },
+      {
+        "arr_flights": 28766.0,
+        "arr_del15": 3867.0,
+        "arr_cancelled": 110.0,
+        "snow_days": 0,
+        "month": "Oct 2024",
+        "late_rate": 0.13442953
+      },
+      {
+        "arr_flights": 25760.0,
+        "arr_del15": 4078.0,
+        "arr_cancelled": 85.0,
+        "snow_days": 1,
+        "month": "Nov 2024",
+        "late_rate": 0.15830745
+      },
+      {
+        "arr_flights": 26211.0,
+        "arr_del15": 5724.0,
+        "arr_cancelled": 162.0,
+        "snow_days": 3,
+        "month": "Dec 2024",
+        "late_rate": 0.2183816
+      },
+      {
+        "arr_flights": 25057.0,
+        "arr_del15": 4930.0,
+        "arr_cancelled": 508.0,
+        "snow_days": 10,
+        "month": "Jan 2025",
+        "late_rate": 0.19675141
+      },
+      {
+        "arr_flights": 23304.0,
+        "arr_del15": 5098.0,
+        "arr_cancelled": 277.0,
+        "snow_days": 5,
+        "month": "Feb 2025",
+        "late_rate": 0.21876073
+      },
+      {
+        "arr_flights": 28387.0,
+        "arr_del15": 6111.0,
+        "arr_cancelled": 326.0,
+        "snow_days": 2,
+        "month": "Mar 2025",
+        "late_rate": 0.2152746
+      },
+      {
+        "arr_flights": 28821.0,
+        "arr_del15": 5670.0,
+        "arr_cancelled": 400.0,
+        "snow_days": 0,
+        "month": "Apr 2025",
+        "late_rate": 0.19673155
+      },
+      {
+        "arr_flights": 30882.0,
+        "arr_del15": 6398.0,
+        "arr_cancelled": 207.0,
+        "snow_days": 0,
+        "month": "May 2025",
+        "late_rate": 0.2071757
+      },
+      {
+        "arr_flights": 31716.0,
+        "arr_del15": 8941.0,
+        "arr_cancelled": 325.0,
+        "snow_days": 0,
+        "month": "Jun 2025",
+        "late_rate": 0.28190819
+      },
+      {
+        "arr_flights": 32417.0,
+        "arr_del15": 10899.0,
+        "arr_cancelled": 877.0,
+        "snow_days": 0,
+        "month": "Jul 2025",
+        "late_rate": 0.33621248
+      },
+      {
+        "arr_flights": 32066.0,
+        "arr_del15": 8227.0,
+        "arr_cancelled": 832.0,
+        "snow_days": 0,
+        "month": "Aug 2025",
+        "late_rate": 0.25656459
+      },
+      {
+        "arr_flights": 30911.0,
+        "arr_del15": 6267.0,
+        "arr_cancelled": 123.0,
+        "snow_days": 0,
+        "month": "Sep 2025",
+        "late_rate": 0.20274336
+      },
+      {
+        "arr_flights": 33197.0,
+        "arr_del15": 8542.0,
+        "arr_cancelled": 103.0,
+        "snow_days": 0,
+        "month": "Oct 2025",
+        "late_rate": 0.25731241
+      },
+      {
+        "arr_flights": 30671.0,
+        "arr_del15": 8036.0,
+        "arr_cancelled": 1750.0,
+        "snow_days": 4,
+        "month": "Nov 2025",
+        "late_rate": 0.26200646
+      },
+      {
+        "arr_flights": 29862.0,
+        "arr_del15": 9964.0,
+        "arr_cancelled": 830.0,
+        "snow_days": 10,
+        "month": "Dec 2025",
+        "late_rate": 0.33366821
+      },
+      {
+        "arr_flights": 27205.0,
+        "arr_del15": 7655.0,
+        "arr_cancelled": 1084.0,
+        "snow_days": 10,
+        "month": "Jan 2026",
+        "late_rate": 0.2813821
+      },
+      {
+        "arr_flights": 27509.0,
+        "arr_del15": 6050.0,
+        "arr_cancelled": 335.0,
+        "snow_days": 4,
+        "month": "Feb 2026",
+        "late_rate": 0.21992802
+      },
+      {
+        "arr_flights": 33593.0,
+        "arr_del15": 9971.0,
+        "arr_cancelled": 1961.0,
+        "snow_days": 5,
+        "month": "Mar 2026",
+        "late_rate": 0.29681779
+      },
+      {
+        "arr_flights": 35550.0,
+        "arr_del15": 9081.0,
+        "arr_cancelled": 1336.0,
+        "snow_days": 0,
+        "month": "Apr 2026",
+        "late_rate": 0.25544304
+      },
+      {
+        "arr_flights": 36651.0,
+        "arr_del15": 7905.0,
+        "arr_cancelled": 410.0,
+        "snow_days": 0,
+        "month": "May 2026",
+        "late_rate": 0.21568306
+      },
+      {
+        "arr_flights": 33913.0,
+        "arr_del15": 8344.0,
+        "arr_cancelled": 1154.0,
+        "snow_days": 0,
+        "month": "Jun 2026",
+        "late_rate": 0.24604134
+      },
+      {
+        "arr_flights": 35303.0,
+        "arr_del15": 8621.0,
+        "arr_cancelled": 1566.0,
+        "snow_days": 0,
+        "month": "Jul 2026",
+        "late_rate": 0.24420021
+      },
+      {
+        "arr_flights": 35533.0,
+        "arr_del15": 11032.0,
+        "arr_cancelled": 833.0,
+        "snow_days": 0,
+        "month": "Aug 2026",
+        "late_rate": 0.31047196
+      },
+      {
+        "arr_flights": 34413.0,
+        "arr_del15": 10034.0,
+        "arr_cancelled": 520.0,
+        "snow_days": 0,
+        "month": "Sep 2026",
+        "late_rate": 0.29157586
+      }
+    ]
+  },
+  "width": "container",
+  "height": 300,
+  "config": {
+    "view": {
+      "stroke": null
+    },
+    "axis": {
+      "labelFontSize": 12,
+      "titleFontSize": 13
+    }
+  },
+  "description": "Monthly O\u2019Hare delay rates against measurable snowfall days. December 2022 is highlighted.",
+  "mark": {
+    "type": "circle",
+    "stroke": "white",
+    "strokeWidth": 0.6
+  },
+  "encoding": {
+    "x": {
+      "field": "snow_days",
+      "type": "quantitative",
+      "title": "Days with measurable snow",
+      "axis": {
+        "tickMinStep": 1
+      }
+    },
+    "y": {
+      "field": "late_rate",
+      "type": "quantitative",
+      "title": "Flights 15+ min late (%)",
+      "axis": {
+        "format": ".0%"
+      }
+    },
+    "color": {
+      "condition": {
+        "test": "datum.month === 'Dec 2022'",
+        "value": "#0e3d7e"
+      },
+      "value": "#6f7d8b"
+    },
+    "opacity": {
+      "condition": {
+        "test": "datum.month === 'Dec 2022'",
+        "value": 1
+      },
+      "value": 0.64
+    },
+    "size": {
+      "condition": {
+        "test": "datum.month === 'Dec 2022'",
+        "value": 155
+      },
+      "value": 62
+    },
+    "tooltip": [
+      {
+        "field": "month",
+        "title": "Month"
+      },
+      {
+        "field": "snow_days",
+        "type": "quantitative",
+        "title": "Measurable snow days"
+      },
+      {
+        "field": "late_rate",
+        "type": "quantitative",
+        "title": "Flights 15+ min late",
+        "format": ".1%"
+      },
+      {
+        "field": "arr_cancelled",
+        "type": "quantitative",
+        "title": "Cancellations",
+        "format": ",.0f"
+      }
+    ]
+  }
+}
