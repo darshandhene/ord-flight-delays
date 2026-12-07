@@ -1,14 +1,128 @@
-title: "Flight Delays at O'Hare: Causes, Airlines and Weather"
-description: "IS 445 Final Project, Part 3: an article about late flights at Chicago O'Hare."
-authors: "Trupti Reddy, Omkar Chougule and Darshan Dhene"
+### How to use this document
+# 1. Fill in your info
+# 2. Re-excecute the build in the command line with: bundle exec jekyll serve
+# 3. Push to github
+# NOTE: it looks like you need to rebuild + repush everytime you update this _config.yml file
 
-# GitHub Pages project site: https://truptireddy23.github.io/ord-flight-delays/
-baseurl: "/ord-flight-delays"
-url: "https://truptireddy23.github.io"
+### Site Settings ###
+title               : "Flight Delays at O'Hare"
+description         : >-
+                      IS 445 Final Project by Trupti Reddy, Omkar Chougule and Darshan Dhene: why flights into Chicago O'Hare arrive late.
+baseurl             : "/ord-flight-delays"   # Change to empty quotes if you are hosting your site at <your-username>.github.io directly,
+#                                             otherwise will be hosted at <your-username>.github.io/{{base_url}}
+repository          : truptireddy23/ord-flight-delays   # Change to <your-username> for github OR, if that doesn't work <your-username>/<your-username>.github.io (or remove it if you don't need remote projects) -- for example, I would put "jnaiman" without the quotes after the ":" here
+open_new_tab        : false                             # Opens external URLs in new tab (works for posts, projects and navbar only)
 
-markdown: kramdown
+
+### Plugins ###
+plugins:
+  - jekyll-archives
+  - jekyll-sitemap
+  - jekyll-paginate-v2
+  - mini_magick
+
+### To specify which port to host locally on -- use if you have multiple sites you want to host 
+port: 4008
+
+### Navbar Settings ###
+nav_exclude:                                            # The following paths are excluded from navbar
+  - pages/tags.html
+  - pages/404.html
+  - pages/index.md
+  - documentation/partials/**                           # For Documentation Only
+
+
+### Author Info ###
+author:
+  name              : Trupti Reddy, Omkar Chougule and Darshan Dhene
+  image             : /ord-flight-delays/assets/pngs/ord_heatmap.png
+#  behance           : your_username
+# dribbble          : your_username
+#  facebook          : your_username
+  github            : truptireddy23/ord-flight-delays
+# gitlab            : your_username
+# instagram         : your_username
+# kaggle            : your_username
+#  linkedin          : your_username
+#  medium            : your_username
+# soundcloud        : your_username
+# spotify           : your_username
+# stackoverflow     : your_user_id
+# tumblr            : your_username.tumblr.com
+#  twitch            : your_username
+#  vimeo             : your_username
+# keybase           : your_username
+
+
+### Posts ###
+permalink: /blog/:title
+
+
+### Collections ###
+collections:
+  projects:
+    output: true
+    permalink: /projects/:name
+  elements:                                             # For Documentation Only
+    output: true                                        # For Documentation Only
+
+
+### Disqus ###
+disqus:
+  shortname: your-short-name-disqus                     # Your website Shortname on disqus
+
+
+### Analytics ###
+analytics:
+  enabled: false                                        # Set true to enable analytics
+  google:
+    tracking_id: your-google-tracking-id
+
+
+### Buy me a coffee ###
+# See https://www.buymeacoffee.com/
+buymeacoffee:
+  enabled: false
+  username: your_username
+  color: "#007bff"
+  message: "Thank you for visiting."                    # Message to be displayed aside from the button for a few seconds.
+  description: "Support me on Buy me a coffee!"
+
+
+### Defaults for collections ###
+defaults:
+  - scope:
+      path: ""
+      type: "projects"
+    values:
+      layout: "page"
+  - scope:                                              # For Documentation Only
+      path: ""                                          # For Documentation Only
+      type: "elements"                                  # For Documentation Only
+    values:                                             # For Documentation Only
+      layout: "element"                                 # For Documentation Only
+  - scope:
+      path: ""
+      type: "posts"
+    values:
+      comments: false                                   # Set to true to enable disqus comments
+
+
+### Exclude from processing ###
+## Add yours here if you have other stuff in your github.io page!!!**
 exclude:
-  - make_charts.py
   - README.md
+  - README.md~
+  - CONTRIBUTING.md
+  - LICENSE.md
+  - LICENSE.md~
+  - config.yml~
+  - "*.log"
+  - "*.ipynb"
+  - "python_notebooks/*"
+  - vendor
+  - make_charts.py
+  - docs
   - data/Airline_Delay_Cause.csv
-  - python_notebooks
+  - Gemfile
+  - Gemfile.lock

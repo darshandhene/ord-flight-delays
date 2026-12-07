@@ -1,7 +1,7 @@
 """Build the Vega-Lite specs for the Part 3 article (Omkar's charts).
 
-Run:  python make_charts.py
-Writes assets/json/dashboard.json and assets/json/airline_causes.json.
+Run:  python make_charts.py   (needs altair 5.x for the template's vega-lite 5, and vl-convert-python)
+Writes assets/json/dashboard.json, assets/json/airline_causes.json and assets/pngs/ord_heatmap.png.
 The specs load the data by URL from our GitHub repo, so the JSON files stay
 tiny and the page always uses the hosted ord_delays.csv.
 """
@@ -81,7 +81,7 @@ def dashboard():
             alt.Tooltip("flights:Q", title="All arrivals", format=",.0f"),
         ],
     ).add_params(pick).properties(
-        width=400, height=330,
+        width=350, height=330,
         title=alt.Title("1. Pick a month",
                         subtitle=["Darker squares = more late flights. Click a square to",
                                   "filter the chart on the right. Shift-click adds more,",
@@ -120,14 +120,14 @@ def dashboard():
             alt.Tooltip("airline_flights:Q", title="Arrivals in selected months", format=",.0f"),
         ],
     ).properties(
-        width=400, height=330,
+        width=350, height=330,
         title=alt.Title("2. See who was late, and why",
                         subtitle=["Each bar is one airline, longest (worst) on top.",
                                   "Colors split the late flights by cause.",
                                   "Shows all months until you click a square."]),
     )
 
-    return style(alt.hconcat(heatmap, bars, spacing=50).resolve_scale(color="independent"))
+    return heatmap, style(alt.hconcat(heatmap, bars, spacing=40).resolve_scale(color="independent"))
 
 
 # ---------------------------------------------------------------------------
@@ -173,7 +173,7 @@ def airline_causes():
             alt.Tooltip("arr_flights:Q", title="Arrivals that month", format=",.0f"),
         ],
     ).properties(
-        width=850, height=320,
+        width=780, height=320,
         title=alt.Title("Delay causes month by month",
                         subtitle="Pick an airline from the menu below the chart. Hover a bar segment for exact numbers."),
     )
@@ -182,6 +182,11 @@ def airline_causes():
 
 if __name__ == "__main__":
     OUT.mkdir(parents=True, exist_ok=True)
-    dashboard().save(OUT / "dashboard.json")
+    heatmap, dash = dashboard()
+    dash.save(OUT / "dashboard.json")
+    # Static image of the heatmap for the project card / landing page (needs vl-convert-python)
+    PNG = Path(__file__).parent / "assets" / "pngs"
+    PNG.mkdir(parents=True, exist_ok=True)
+    style(heatmap.properties(title="Late arrivals at O'Hare by month")).save(PNG / "ord_heatmap.png", scale_factor=2)
     airline_causes().save(OUT / "airline_causes.json")
     print("Wrote", *sorted(p.name for p in OUT.glob("*.json")))
